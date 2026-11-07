@@ -1,4 +1,4 @@
-# Hi, I'm Daniya Qazi 👋
+# Hi, I'm Daniya Qazi 
 
 
 I build practical web applications with a focus on **backend engineering, REST APIs, database design, and scalable application architecture**. Currently strengthening my skills in Python backend development and cloud technologies.
@@ -12,7 +12,7 @@ I build practical web applications with a focus on **backend engineering, REST A
   <br/>
   <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma,git,github,postman" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=aws,docker,vercel,render,vite,vscode" />
+  <img src="https://skillicons.dev/icons?i=vercel,render,vite,vscode" />
 </p>
 
 ### 🚀 Currently Working On
