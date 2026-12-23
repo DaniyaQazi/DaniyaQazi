@@ -1,43 +1,59 @@
-# Hi, I'm Daniya Qazi 
+# Hi, I'm Daniya Qazi 👋
 
+**Backend Developer | Python | JavaScript | Node.js | FastAPI**
 
-I build practical web applications with a focus on **backend engineering, REST APIs, database design, and scalable application architecture**. Currently strengthening my skills in Python backend development and cloud technologies.
+I'm a Computer Science graduate currently pursuing MCA, with an interest in building practical, scalable web applications. I enjoy working on backend systems, designing RESTful APIs, managing databases, and solving real-world problems through code.
+
+Currently expanding my expertise in Python backend development, API architecture, and full-stack engineering.
 
 ---
 
 ### 🛠️ Tech Stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,python,java,react,nodejs,express,fastapi" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma,git,github,postman" />
-  <br/>
-  <img src="https://skillicons.dev/icons?i=vercel,render,vite,vscode" />
-</p>
+**Languages & Frameworks**
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=js,python,java,react,nodejs,express,fastapi](https://skillicons.dev/icons?i=js,python,java,react,nodejs,express,fastapi)" /> \</p>
+
+**Databases & Tools**
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma,git,github,postman](https://skillicons.dev/icons?i=mongodb,postgres,mysql,prisma,git,github,postman)" />
+\</p>
+
+**Development & Deployment**
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=vercel,render,vite,vscode](https://skillicons.dev/icons?i=vercel,render,vite,vscode)" /> \</p>
+
+---
 
 ### 🚀 Currently Working On
 
-- **StressSense** — Employee stress and wellbeing prediction system using React, Node.js, FastAPI, and machine learning.
-- **Customer Support CRM** — Full-stack ticket management application built with React, Node.js, Express, and MongoDB.
+- **FurrCare** — A full-stack project focused on building practical solutions using modern web technologies.
 
-### 💻 Core Interests
+### 💻 Technical Interests
 
-- Backend development and RESTful API design
-- Authentication, authorization, and API security
-- Database design and query optimization
+- Backend development and REST API design
 - Python backend development with FastAPI
-- Cloud deployment and AWS fundamentals
-- Clean code, debugging, and problem-solving
+- Node.js and Express.js
+- Database design and management
+- Authentication and authorization
+- API integration and security
+- Cloud deployment and application architecture
+- Problem-solving and debugging
+
+---
 
 ### 🌐 Connect With Me
 
-<p align="left">
-  <a href="https://github.com/DaniyaQazi">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/daniya-qazi-456b4742a">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+\<p align="left">
+&#x20; \<a href="[https://github.com/DaniyaQazi](https://github.com/DaniyaQazi)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://linkedin.com/in/daniya-qazi-456b4742a](https://linkedin.com/in/daniya-qazi-456b4742a)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
-*Learning continuously. Building consistently. Engineering with purpose.*
+---
+
+*Learning continuously. Building consistently. Growing as a developer.*
