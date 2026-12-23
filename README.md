@@ -1,6 +1,6 @@
 # Hi, I'm Daniya Qazi 👋
 
-**Backend Developer | Python | JavaScript | Node.js | FastAPI**
+**Software Developer | Python | JavaScript | Node.js | FastAPI**
 
 I'm a Computer Science graduate currently pursuing MCA, with an interest in building practical, scalable web applications. I enjoy working on backend systems, designing RESTful APIs, managing databases, and solving real-world problems through code.
 
